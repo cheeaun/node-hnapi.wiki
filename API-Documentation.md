@@ -1,4 +1,4 @@
-**Note**: All responses are cached for 5 minutes.
+**Note**: All responses are cached for 10 minutes.
 
 GET /news
 =========
