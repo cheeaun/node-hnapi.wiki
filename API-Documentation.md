@@ -1,18 +1,11 @@
 **Note**: All responses are cached for 10 minutes.
 
-GET /news
+GET /news?page=1
 =========
 
 Returns the 30 stories/posts from the front page.
 
 Example request: [http://node-hnapi.herokuapp.com/news](http://node-hnapi.herokuapp.com/news)
-
-GET /news2
-==========
-
-Returns the next 30 stories/posts from the front page.
-
-Example request: [http://node-hnapi.herokuapp.com/news2](http://node-hnapi.herokuapp.com/news2)
 
 GET /item/:id
 =============
