@@ -10,7 +10,7 @@ Example request: [http://node-hnapi.herokuapp.com/news](http://node-hnapi.heroku
 GET /item/:id
 =============
 
-Returns the details of the story/post/item with (nested) comments.
+Returns the details of the story/post with (nested) comments.
 
 Example request: [http://node-hnapi.herokuapp.com/item/3338485](http://node-hnapi.herokuapp.com/item/3338485)
 
